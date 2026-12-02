@@ -168,5 +168,69 @@
     "url": "https://www.pcauto.com.cn/news/5195/51951446.html",
     "publishedAt": "2026-11-27",
     "evidenceNote": "11月27日的专访原文记录了企业受访者对数据来源及动态支撑功能的说明，日产中国同日的上市稿确认 NX7 配备这款 AI 座椅。属于车企披露的上市产品应用，具体模型、训练方式及独立测试结果未公开。"
+  },
+  {
+    "title": "继巧智能在座椅工厂试运行面套压印和花样缝纫机器人",
+    "summary": "据继巧智能披露，机器人在汽车座椅工厂连续三周承担面套压印和花样机缝纫，从识别物料位置到完成作业可自主执行，两项场景累计完成近万件。另一道卡条缝合工序仍在实验室训练。",
+    "category": "面套",
+    "relatedCategories": [],
+    "aiRelation": "direct",
+    "sourceName": "上海证券报·中国证券网（陈铭）",
+    "url": "https://www.cnstock.com/commonDetail/834000",
+    "publishedAt": "2026-11-26",
+    "evidenceNote": "11月26日署名原稿引述继峰股份与灵心巧手的合资公司继巧智能，将相关工作明确列为柔性物料操作的物理 AI 应用。三周和近万件均为企业披露的本轮试运行数据，覆盖两道面套工序。"
+  },
+  {
+    "title": "日本发条获美国专利：靠背调角时，扶手随动以维持预设间隙",
+    "summary": "座椅靠背向前或向后倾斜时，控制器指令坐垫侧面的滑动机构移动扶手，使扶手后端与靠背前端在侧视方向上保持预设间隙。美国授权文本给出了调角机构与扶手滑动机构的联动关系。",
+    "category": "控制器",
+    "relatedCategories": [
+      "执行器",
+      "核心件"
+    ],
+    "aiRelation": "enabling",
+    "sourceName": "美国专利商标局（日本发条）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12815040",
+    "publishedAt": "2026-12-01",
+    "evidenceNote": "US 12,815,040 B2 于12月1日授权，美国申请文本已于2023年11月16日公开。第1项权利要求以预设几何间隙控制扶手位置，属于座椅联动控制基础。授权文件未提供车型量产数据。"
+  },
+  {
+    "title": "现代坦迪斯获美国专利：通过执行器联动折背、倾座和前滑",
+    "summary": "乘员操作进出通道操作件后，执行器经拉索解除靠背调角器的锁止。靠背向前折叠时，杠杆与第二条拉索带动座椅后侧脱扣，随后座椅倾转并沿滑轨前移，为后方乘员留出通道。",
+    "category": "执行器",
+    "relatedCategories": [
+      "核心件"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（现代坦迪斯）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12815044",
+    "publishedAt": "2026-12-01",
+    "evidenceNote": "US 12,815,044 B2 于12月1日授权，美国申请文本已于2024年9月5日公开。权利要求描述用户操作后通过执行器和机械机构完成的顺序动作，未披露 AI 判断或量产车型。"
+  },
+  {
+    "title": "TS TECH 获美国专利：座椅加热片随面套边缘固定到衬垫沟槽",
+    "summary": "TS TECH 将片状加热器固定在面套背面，两个发热区之间以较窄的连接段跨过衬垫沟槽。连接段边缘与面套边缘相连，装配时一起拉入另一条沟槽。专利针对的是座椅内部加热片的安装工序。",
+    "category": "核心件",
+    "relatedCategories": [
+      "面套"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（TS TECH）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12815052",
+    "publishedAt": "2026-12-01",
+    "evidenceNote": "US 12,815,052 B2 于12月1日授权。国际申请于2023年4月6日公开，美国申请于2024年12月12日公开。此次进展为美国授权；第1项权利要求限定了加热片、面套与沟槽的装配结构，未披露 AI 或量产效果。"
+  },
+  {
+    "title": "日本发条公开美国专利申请，用乘员历史设置估算座椅加热分区与温度",
+    "summary": "该申请为坐垫和靠背分别配置可控加热单元，也可扩展到头枕。控制器识别乘员，记录各区启停状态和设定温度；从属权利要求进一步提出，用这些记录估算下次开启哪些区域以及设定温度。",
+    "category": "控制器",
+    "relatedCategories": [
+      "核心件"
+    ],
+    "aiRelation": "enabling",
+    "sourceName": "美国专利商标局（日本发条）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260374250",
+    "publishedAt": "2026-11-26",
+    "evidenceNote": "US 2026/0374250 A1 于11月26日公开，所对应的国际申请提交于2023年12月。第4、5项权利要求分别涉及日志和基于日志的估算，未限定使用机器学习模型。收录为个性化热舒适控制的研发方案。"
   }
 ]
