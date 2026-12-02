@@ -3,7 +3,11 @@
     "title": "Leggett Dynamics智能无刷座椅电机获PACE Pilot奖：支持车级ECU直连执行器",
     "summary": "Leggett Dynamics宣布，其Smart Brushless Motor获得2026年Automotive News PACE Pilot奖。该电机可在有或没有座椅级ECU的架构下运行，使车级ECU直接与各座椅执行器通信，面向集中式和区域式电子电气架构，并支持软件更新。公司同时披露其在体积、重量、线束复杂度、NVH、耐久和EMC方面的设计目标，乘员侧表现包括更安静平顺的调节和更快的记忆位置调用。",
     "category": "电机",
-    "relatedCategories": ["执行器", "控制器", "线束"],
+    "relatedCategories": [
+      "执行器",
+      "控制器",
+      "线束"
+    ],
     "aiRelation": "enabling",
     "sourceName": "Leggett Dynamics 官方",
     "url": "https://leggettdynamics.com/news/leggett-dynamics-wins-2026-automotive-news-pace-pilot-award-for-smart-brushless-motor",
@@ -14,7 +18,9 @@
     "title": "계양전기获现代五款车型座椅电机供应商资格：覆盖滑轨、高度与靠背调节",
     "summary": "계양전기（Keyang Electric Machinery）在韩国DART披露，已被现代汽车选为五款车型的汽车部件供应商，涉及中大型轿车、中大型RV及电动车，品目为座椅滑轨、高度和靠背调节电机总成。公司说明，实际供货及销售将经后续确定的一级座椅模块供应商进行，车型和品目也可能随客户生产计划与项目进度调整；公告未披露金额、数量或量产时间。",
     "category": "电机",
-    "relatedCategories": ["执行器"],
+    "relatedCategories": [
+      "执行器"
+    ],
     "aiRelation": "adjacent",
     "sourceName": "계양전기 DART 官方披露",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800155",
@@ -25,7 +31,9 @@
     "title": "Magna EcoSphere生物基座椅泡沫获PACE Pilot关注：可再生成分进入树脂与异氰酸酯体系",
     "summary": "Magna在2026年Automotive News PACE Awards发布中披露，处于商业化前阶段的EcoSphere生物基座椅泡沫获得PACE Pilot Innovation to Watch。该体系把可再生资源引入树脂混合物及异氰酸酯组分；Magna称其可再生成分最高约20%，相较传统聚氨酯泡沫的二氧化碳生成量低约18%，同时保持高性能座椅泡沫所需属性。上述比例与减排数据均为企业披露，原文未给出独立第三方验证，也未说明已量产装车。",
     "category": "发泡",
-    "relatedCategories": ["整椅"],
+    "relatedCategories": [
+      "整椅"
+    ],
     "aiRelation": "adjacent",
     "sourceName": "Magna International",
     "url": "https://www.magna.com/stories/news-press-release/2026/magna-earns-three-honors-at-2026-automotive-news-pace-awards",
@@ -36,7 +44,11 @@
     "title": "Aptiv车内摄像头AOC获PACE奖：AI替代座椅内乘员感知硬件与线束",
     "summary": "Aptiv的Advanced Occupancy Classification（AOC）获2026年Automotive News PACE Award。该方案以车内摄像头、人工智能与计算机视觉识别乘员体型、姿态和座位位置，为气囊展开策略提供信息，并以软件替代传统座椅内传感硬件及部分线束。Aptiv称其在FMVSS 208规定的测试用例中达到100%准确率、系统成本最多降低40%；这些数字属于企业在限定法规测试场景下的披露，不能外推为所有真实道路与乘员场景的准确率。",
     "category": "核心件",
-    "relatedCategories": ["控制器", "线束", "整椅"],
+    "relatedCategories": [
+      "控制器",
+      "线束",
+      "整椅"
+    ],
     "aiRelation": "direct",
     "sourceName": "Aptiv",
     "url": "https://www.aptiv.com/en/newsroom/article/aptiv-earns-multiple-2026-automotive-news-pace-awards",
@@ -47,7 +59,9 @@
     "title": "Autoliv座椅中心化Omni Safety获PACE Pilot认可：安全带、气囊与锁销协同保护躺姿乘员",
     "summary": "Autoliv的Omni Safety概念获得2026年Automotive News PACE Pilot Innovation to Watch。该方案围绕座椅集成安全带、气囊和锁销装置，并与座椅及车辆接口协同，面向自动驾驶场景中的后仰坐姿。Autoliv称其可在保持舒适性的同时减少下潜，并降低头部、颈部、骨盆和腰椎受伤风险。官方稿件明确PACE Pilot项目处于可运行示范阶段、尚无商业合同，因此不能视为量产定点或完成整车验证。",
     "category": "核心件",
-    "relatedCategories": ["整椅"],
+    "relatedCategories": [
+      "整椅"
+    ],
     "aiRelation": "adjacent",
     "sourceName": "Autoliv",
     "url": "https://www.autoliv.com/sites/autoliv/files/pr/202611180669-1.pdf",
@@ -58,7 +72,10 @@
     "title": "HDI America拟投4700万美元建座椅部件厂：泡沫垫、头枕与扶手产能落地佐治亚",
     "summary": "美国佐治亚州政府宣布，现代工业旗下HDI America计划在坎德勒县建设约17.5万平方英尺的新工厂，投资4700万美元，并计划到2030年创造至少185个岗位。州政府原文及HDI America负责人引语说明，该公司生产汽车座椅泡沫垫、头枕、扶手等部件；新厂位于Metter-Candler I-16工业园，计划2028年全面运营。上述投资、就业与投产时间均为当时规划，不代表工厂已建成或已经实现量产交付。",
     "category": "发泡",
-    "relatedCategories": ["核心件", "整椅"],
+    "relatedCategories": [
+      "核心件",
+      "整椅"
+    ],
     "aiRelation": "adjacent",
     "sourceName": "美国佐治亚州州长办公室",
     "url": "https://gov.georgia.gov/press-releases/2026-11-17/gov-kemp-hdi-america-invests-47-million-candler-county",
@@ -80,7 +97,10 @@
     "title": "Leggett Dynamics获印度车企气动按摩座椅项目：以顺序充气实现分区支撑",
     "summary": "Leggett Dynamics宣布，在印度市场获得一家未具名主机厂的气动按摩系统项目。系统通过顺序控制的充气腔体沿人体肌肉分布，为上下背部提供可调支撑；公司称方案结合区域工程、本地化生产与本地供应。原文未披露车型、项目金额、供货规模、量产时间或客户验收状态。",
     "category": "核心件",
-    "relatedCategories": ["整椅", "执行器"],
+    "relatedCategories": [
+      "整椅",
+      "执行器"
+    ],
     "aiRelation": "enabling",
     "sourceName": "Leggett Dynamics",
     "url": "https://leggettdynamics.com/news/leggett-dynamics-accelerates-growth-in-india-with-pneumatic-massage-system-win",
@@ -91,7 +111,11 @@
     "title": "Brills在DYA座椅产线部署AI视觉终检：识别面套缺陷、漏件与错装",
     "summary": "Brills披露，其为韩国整椅供应商DYA的光州、华城和仁州工厂提供座椅装配、检测与物流机器人方案，2026年已完成或推进17个项目，合计金额46.8亿韩元。终检环节由六轴机器人和视觉相机在10秒内拍摄单个座椅数十处位置，AI识别皮革褶皱、划痕、部件缺失以及颜色或材料错装，结果写入MES形成质量履历。项目仍处于分批交付与验收阶段，金额、节拍及识别能力均为企业披露。",
     "category": "整椅",
-    "relatedCategories": ["面套", "开关", "控制器"],
+    "relatedCategories": [
+      "面套",
+      "开关",
+      "控制器"
+    ],
     "aiRelation": "direct",
     "sourceName": "Brills Corp（企业署名稿，经Public发布）",
     "url": "https://www.publicnow.com/view/43100F50EB0871FEBEB5503411CE23563112CBC2",
@@ -102,11 +126,47 @@
     "title": "丰田纺织在Woven City验证座椅揺动与生体反应：为舒适空间研发积累长期数据",
     "summary": "丰田纺织将在Toyota Woven City设置T-RELAB实证空间，把声音、热、光、香气和座椅揺动设备组合在搭载开发装置的座椅与照明环境中，分析各功能与体验者生体反应之间的关系，并观察多功能组合效果。计划实证期为2026年11月30日至2027年3月，重点是生活场景下的持续使用、数据采集和长期观察，所得知识将用于后续产品开发。",
     "category": "整椅",
-    "relatedCategories": ["核心件", "执行器"],
+    "relatedCategories": [
+      "核心件",
+      "执行器"
+    ],
     "aiRelation": "enabling",
     "sourceName": "Toyota Boshoku",
     "url": "https://www.toyota-boshoku.com/jp/news/261124.php",
     "publishedAt": "2026-11-24",
     "evidenceNote": "Toyota Boshoku官方原文标注2026-11-24，明确T-RELAB搭载声音、热、光、香气和座椅揺动开发装置，将分析座椅各功能与生体反应的关系，并在日常使用中持续采集数据和长期观察；实证计划为2026-11-30至2027年3月。原文未披露AI或机器学习，也未报告试验结果或量产应用，因此归为智能座椅舒适研发的数据基础，而非AI应用。"
+  },
+  {
+    "title": "ZF LIFETEC 的加热安全带进入量产，二代概念用热模型调温",
+    "summary": "ZF LIFETEC 已为一家欧洲车企量产加热安全带。发热导线织入带体，车辆进入行驶模式后可将带体加热至 36–40℃，与座椅加热互补。二代 Heat Belt 2.0 仍处于概念阶段，按热模型计算所需加热功率。",
+    "category": "核心件",
+    "relatedCategories": [],
+    "aiRelation": "adjacent",
+    "sourceName": "ZF LIFETEC",
+    "url": "https://zf-lifetec.com/press-releases/Heat-Belt-Series-Production",
+    "publishedAt": "2026-12-02",
+    "evidenceNote": "企业原稿分别说明了首代量产和二代概念的进度。二代算法参考人体温度参数和车内外温度实时调节功率。原文披露的是热模型，未披露机器学习。"
+  },
+  {
+    "title": "长安启源 NEVO X 用旋转座椅在四座与六座之间切换",
+    "summary": "长安启源在泰国车展展示 NEVO X 概念车。座舱采用 4+2 布局，通过零重力座椅旋转和姿态调整切换乘坐模式。可收起的方向盘和踏板则为休息、交谈腾出空间。",
+    "category": "整椅",
+    "relatedCategories": [],
+    "aiRelation": "enabling",
+    "sourceName": "IT之家（问舟）",
+    "url": "https://www.ithome.com/1/035/374.htm",
+    "publishedAt": "2026-12-01",
+    "evidenceNote": "12月1日的署名首秀报道描述了座椅动作及两种布局。长安汽车12月2日发布的企业稿另行确认了六座概念车与可收折驾驶操纵件。证据限于智能座舱的空间调节设计，未披露座椅使用 AI 算法或已量产。"
+  },
+  {
+    "title": "东风日产 NX7 上市，座椅可按体形和车辆动作调节支撑",
+    "summary": "东风日产在广州车展推出 NX7。李桐在专访中介绍，AI 零压云毯座椅 2.0 会按乘员体形提供支撑，并与底盘、车身联动，随加速、减速和转弯调整。李桐称，开发团队参考了十多万用户的数据。",
+    "category": "整椅",
+    "relatedCategories": [],
+    "aiRelation": "direct",
+    "sourceName": "太平洋汽车（东风日产李桐专访）",
+    "url": "https://www.pcauto.com.cn/news/5195/51951446.html",
+    "publishedAt": "2026-11-27",
+    "evidenceNote": "11月27日的专访原文记录了企业受访者对数据来源及动态支撑功能的说明，日产中国同日的上市稿确认 NX7 配备这款 AI 座椅。属于车企披露的上市产品应用，具体模型、训练方式及独立测试结果未公开。"
   }
 ]
