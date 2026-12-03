@@ -232,5 +232,22 @@
     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260374250",
     "publishedAt": "2026-11-26",
     "evidenceNote": "US 2026/0374250 A1 于11月26日公开，所对应的国际申请提交于2023年12月。第4、5项权利要求分别涉及日志和基于日志的估算，未限定使用机器学习模型。收录为个性化热舒适控制的研发方案。"
+  },
+  {
+    "title": "FORVIA 预告 CES 智能座椅：AI 代理联动电机与气动执行器调节支撑",
+    "summary": "FORVIA 将在 CES 2027 展示智能座椅。系统以最多16个互联感知单元绘制压力分布，持续判断乘员姿态，并由 AI 代理联动电机和气动执行器，调整座椅位置、形状与软硬度。",
+    "category": "整椅",
+    "relatedCategories": [
+      "核心件",
+      "电机",
+      "执行器",
+      "控制器"
+    ],
+    "aiRelation": "direct",
+    "sourceName": "FORVIA HELLA",
+    "url": "https://www.hella.com/en/Newsroom/Press-Releases/2026-12-02-CES-2027-10017/",
+    "publishedAt": "2026-12-02",
+    "evidenceNote": "12月2日企业新闻稿明确说明 AI 代理、乘员姿态感知、最多16个压力感知单元以及电机/气动执行器联动。稿件表述为 CES 2027 展示方案，未证明已量产；“最高20倍灵敏度”为企业设计口径。"
   }
 ]
+
