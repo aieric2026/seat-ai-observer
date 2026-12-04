@@ -248,6 +248,20 @@
     "url": "https://www.hella.com/en/Newsroom/Press-Releases/2026-12-02-CES-2027-10017/",
     "publishedAt": "2026-12-02",
     "evidenceNote": "12月2日企业新闻稿明确说明 AI 代理、乘员姿态感知、最多16个压力感知单元以及电机/气动执行器联动。稿件表述为 CES 2027 展示方案，未证明已量产；“最高20倍灵敏度”为企业设计口径。"
+  },
+  {
+    "title": "Samhyun 获通风座椅 BLDC 鼓风电机与 PCBA 供货资格，计划 2027 年量产",
+    "summary": "韩国 Samhyun 宣布成为某 H 公司通风座椅鼓风电机与 PCBA 供应商，产品面向高端车型，计划自 2027 年起分阶段量产。公司称项目将原有有刷直流电机改为 BLDC 电机，并由韩国总部建设 PCBA 的 SMT 产线、印度工厂承担电机生产与总装。",
+    "category": "电机",
+    "relatedCategories": [
+      "核心件"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "NewsPim（Samhyun 声明）",
+    "url": "https://web3.newspim.com/news/view/20261130000964",
+    "publishedAt": "2026-11-30",
+    "evidenceNote": "11月30日报道引述 Samhyun 当日声明；Samhyun 官网新闻页同日登记并链接该稿。客户仅披露为“H公司”，量产起点为企业计划；“高端车型首次采用 BLDC”的表述属于公司口径。原文未披露 AI 或机器学习，故归为相邻产业技术。"
   }
 ]
+
 
