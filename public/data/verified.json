@@ -261,7 +261,19 @@
     "url": "https://web3.newspim.com/news/view/20261130000964",
     "publishedAt": "2026-11-30",
     "evidenceNote": "11月30日报道引述 Samhyun 当日声明；Samhyun 官网新闻页同日登记并链接该稿。客户仅披露为“H公司”，量产起点为企业计划；“高端车型首次采用 BLDC”的表述属于公司口径。原文未披露 AI 或机器学习，故归为相邻产业技术。"
+  },
+  {
+    "title": "Lectra 梳理老旧汽车裁剪设备的五类隐性成本，强调数据可视性与材料利用",
+    "summary": "Lectra 面向汽车裁剪车间总结老旧设备的五类隐性成本：非计划停机、生产率受限、材料与运营成本上升、绩效数据可视性不足，以及备件和技术逐步淘汰。文章建议在设备成为关键风险前评估升级，以改善生产连续性、材料利用和持续改进能力。",
+    "category": "面套",
+    "relatedCategories": [],
+    "aiRelation": "adjacent",
+    "sourceName": "Lectra",
+    "url": "https://www.lectra.com/en/library/5-hidden-costs-of-aging-cutting-equipment",
+    "publishedAt": "2026-12-07",
+    "evidenceNote": "Lectra 官方内容库卡片标注 Published on December 7, 2026，正文页标注 Edited on December 7, 2026，两处日期一致。正文针对汽车裁剪车间的一般设备更新论证，未披露具体座椅面套客户、量化改善结果、AI模型或机器学习应用，因此归为相邻产业技术。"
   }
 ]
+
 
 
