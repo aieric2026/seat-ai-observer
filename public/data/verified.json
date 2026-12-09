@@ -272,8 +272,16 @@
     "url": "https://www.lectra.com/en/library/5-hidden-costs-of-aging-cutting-equipment",
     "publishedAt": "2026-12-07",
     "evidenceNote": "Lectra 官方内容库卡片标注 Published on December 7, 2026，正文页标注 Edited on December 7, 2026，两处日期一致。正文针对汽车裁剪车间的一般设备更新论证，未披露具体座椅面套客户、量化改善结果、AI模型或机器学习应用，因此归为相邻产业技术。"
+  },
+  {
+    "title": "Lectra 案例显示汽车裁剪车间以实时数据可视化支撑规模化改造",
+    "summary": "Lectra 介绍一家中国西南汽车供应商的裁剪车间改造：在扩充产能的同时，引入运行数据可视化与关键指标监控，把分散信息转为持续改进和客观决策的基础。该案例面向汽车覆盖材料裁剪，但未披露客户名称、AI模型或座椅终端应用，属于面套制造的智能化基础。",
+    "category": "面套",
+    "relatedCategories": [],
+    "aiRelation": "enabling",
+    "sourceName": "Lectra 官方",
+    "url": "https://www.lectra.com/en/library/how-a-leading-automotive-supplier-built-a-smarter-more-scalable-cutting-room",
+    "publishedAt": "2026-12-08",
+    "evidenceNote": "Lectra 官方页面标注“Edited on December 8, 2026”，正文说明中国西南一家汽车供应商通过更完整的生产数据、实时可视化和关键指标监控提升裁剪车间的可扩展性与持续改进能力，并指向 Algopex 实时数据方案。原文未声称使用人工智能，也未明确客户或最终座椅项目，因此归为智能化基础（enabling），不作AI应用成效外推。"
   }
 ]
-
-
-
