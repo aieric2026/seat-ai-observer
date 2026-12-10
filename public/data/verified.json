@@ -283,5 +283,47 @@
     "url": "https://www.lectra.com/en/library/how-a-leading-automotive-supplier-built-a-smarter-more-scalable-cutting-room",
     "publishedAt": "2026-12-08",
     "evidenceNote": "Lectra 官方页面标注“Edited on December 8, 2026”，正文说明中国西南一家汽车供应商通过更完整的生产数据、实时可视化和关键指标监控提升裁剪车间的可扩展性与持续改进能力，并指向 Algopex 实时数据方案。原文未声称使用人工智能，也未明确客户或最终座椅项目，因此归为智能化基础（enabling），不作AI应用成效外推。"
+  },
+  {
+    "title": "Adient 披露 AI 焊缝检测落地，并将智能座椅控制单元列入产品演进",
+    "summary": "Adient 在12月9日提交的投资者演示中，把 AI 焊缝检测列为已验证的座椅制造自动化能力，并称其与质量逃逸、间接人工和遏制成本改善相关；同一材料还将用于座舱智能化的智能座椅控制单元列入产品创新方向。演示同时说明自动化扩张及后续目标受资本投入、项目节奏和产量影响。",
+    "category": "整椅",
+    "relatedCategories": [
+      "骨架",
+      "面套",
+      "控制器"
+    ],
+    "aiRelation": "direct",
+    "sourceName": "Adient 向美国 SEC 提交的投资者演示",
+    "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054126000150/jpminvestorvisit12-9x26f.htm",
+    "publishedAt": "2026-12-09",
+    "evidenceNote": "SEC 8-K 显示报告日期为2026-12-09并将该演示列为 Exhibit 99.1。演示第6页明确写有“AI WELD INSPECTION”并标注已实现的质量/人工/遏制成本改善，第7页列出“AI+: smart seat control units for cabin smartification”。本文只把前者视为制造AI应用、后者视为产品研发方向；不把自动化路线图或目标当成已完成。"
+  },
+  {
+    "title": "Lear模块化热舒适座椅获PACE奖：ComfortFlex与ComfortMax简化功能集成",
+    "summary": "Lear宣布，其模块化热舒适系统获得2026年Automotive News PACE奖。ComfortFlex把加热、通风、按摩等两项或多项功能组合为模块，ComfortMax则把相关功能集成进座椅面套以支持自动化装配。Lear称，具体车型配置下可最多减少50%部件并节约约20%成本；该技术2024年首次推出，目前覆盖17家车企、47个车型项目。本次新增事件是获奖公告，并非产品首次发布。",
+    "category": "整椅",
+    "relatedCategories": [
+      "面套",
+      "核心件"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "Lear 官方",
+    "url": "https://www.lear.com/newsroom/lear-wins-2026-automotive-news-pace-award-for-modular-thermal-comfort-technologies",
+    "publishedAt": "2026-11-18",
+    "evidenceNote": "Lear官方新闻稿标注2026-11-18，明确ComfortFlex和ComfortMax Seat的功能组合、面套集成、自动化装配及适用项目范围。原文未披露AI或机器学习模型，因此归为相邻产业技术；奖项是本次新事件，技术于2024年已首次推出，不表述为新产品首发。"
+  },
+  {
+    "title": "丰田纺织开发市售车全桶式座椅：GFRP骨架兼顾轻量化与薄型化",
+    "summary": "丰田纺织宣布首次开发面向市售车型的全桶式座椅“TB Sports Full Bucket”，并获计划于2027年1月上旬上市的GRMN Corolla采用。座椅骨架首次采用玻璃纤维增强塑料（GFRP），利用材料刚性实现轻量化和靠背薄型化；造型还吸收专业赛车手意见，以兼顾身体保持、转向和换挡操作。公告未披露减重幅度或批量交付状态。",
+    "category": "整椅",
+    "relatedCategories": [
+      "骨架"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "Toyota Boshoku 官方",
+    "url": "https://www.toyota-boshoku.com/jp/news/261117.php",
+    "publishedAt": "2026-11-17",
+    "evidenceNote": "丰田纺织日本官网原文标注2026-11-17，明确这是公司首次面向市售车型开发全桶式座椅，并说明GRMN Corolla采用计划、GFRP骨架及轻量化和薄型化目标。原文未披露AI或机器学习，因此归为相邻产业技术；上市时间为当时计划，不外推为已经批量交付。"
   }
 ]
