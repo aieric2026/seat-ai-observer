@@ -1,5 +1,33 @@
 [
   {
+    "title": "Lotus 为 Karma Gyesera 设计并制造轻量化座椅，采用钢与铸镁骨架",
+    "summary": "Lotus Engineering 获选为 Karma Gyesera Grand Coupe 设计、工程开发和制造座椅。座椅在英国 Hethel 工厂生产并直供整车装配线，骨架采用轻量化钢与铸镁组合，表面使用 Bridge of Weir 皮革和 Alcantara。该项目体现低批量高端座椅的工程与制造能力，原文未披露 AI 应用。",
+    "category": "整椅",
+    "relatedCategories": [
+      "骨架",
+      "面套"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "Lotus Cars",
+    "url": "https://www.lotuscars.com/en/press/news/2027-karma-gyesera-grand-coupe",
+    "publishedAt": "2026-12-09",
+    "evidenceNote": "Lotus Cars 官方新闻稿标注 2026-12-09，明确 Lotus Engineering 负责 Gyesera 座椅的设计、工程开发和制造，并说明轻量化钢/铸镁骨架、皮革与 Alcantara 面料以及 Hethel 生产后直供装配线。原文未披露 AI 或机器学习；车型到店时间属于企业计划，故仅按相邻产业技术记录。"
+  },
+  {
+    "title": "Joyson、Brose 与 Brose Sitech 展示第二代 SlimSeat，整合薄型座椅与乘员保护",
+    "summary": "Joyson Safety Systems、Brose 与 Brose Sitech 在 Airbag 2026 研讨会上展示第二代 Brose SlimSeat。该演示把薄型座椅结构与约束保护技术结合，面向自动驾驶、灵活座舱布局及后仰坐姿，强调空间、舒适、人体工学与乘员保护的协同设计。原文属于概念展示，未披露量产项目或 AI 算法。",
+    "category": "整椅",
+    "relatedCategories": [
+      "骨架",
+      "核心件"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "Joyson Safety Systems",
+    "url": "https://www1.joysonsafety.com/en/medias/press-releases/jss-brose-brose-sitech-at-airbag-2026/",
+    "publishedAt": "2026-12-08",
+    "evidenceNote": "Joyson Safety Systems 企业原稿标注 2026-12-08，并明确第二代 Brose SlimSeat 在 Airbag 2026 展示；正文说明该方案将 Brose/Brose Sitech 的薄型座椅概念与 JSS 约束技术结合，面向灵活布局和后仰坐姿。原文未披露 AI、机器学习、客户定点或量产进度，因此归为相邻产业技术。"
+  },
+  {
     "title": "Leggett Dynamics智能无刷座椅电机获PACE Pilot奖：支持车级ECU直连执行器",
     "summary": "Leggett Dynamics宣布，其Smart Brushless Motor获得2026年Automotive News PACE Pilot奖。该电机可在有或没有座椅级ECU的架构下运行，使车级ECU直接与各座椅执行器通信，面向集中式和区域式电子电气架构，并支持软件更新。公司同时披露其在体积、重量、线束复杂度、NVH、耐久和EMC方面的设计目标，乘员侧表现包括更安静平顺的调节和更快的记忆位置调用。",
     "category": "电机",
