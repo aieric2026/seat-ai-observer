@@ -1,5 +1,32 @@
 [
   {
+    "title": "Aptiv 推出座舱感知数据与验证服务，用合成和实测数据测试机器学习功能",
+    "summary": "Aptiv 发布 In-Cabin Data and Validation Services Suite，面向驾驶员与座舱监测系统的开发、训练、测试和验证。方案组合真实数据、合成数据、数字孪生、场景生成与实车测试，把数千个记录场景扩展为数百万个可配置测试用例。Aptiv 称该方法可将验证成本最多降低70%；该比例属于企业口径。",
+    "category": "控制器",
+    "relatedCategories": [
+      "核心件"
+    ],
+    "aiRelation": "direct",
+    "sourceName": "Aptiv",
+    "url": "https://www.aptiv.com/en/newsroom/article/aptiv-expands-in-cabin-sensing-solutions-with-data-and-validation-services-suite",
+    "publishedAt": "2026-12-10",
+    "evidenceNote": "Aptiv 官方新闻稿标注 2026-12-10，明确方案服务于软件定义和机器学习功能，提供用于座舱感知系统开发、训练和验证的真实/合成数据，并由 AI/ML、Interior Sensing and Cockpit 负责人说明验证策略。该条属于 AI 研发与验证能力，不代表具体座椅调节算法或已通过独立认证；最多70%成本降低为企业声明。"
+  },
+  {
+    "title": "Smart Eye 获46款车型乘员监测软件项目，计划2029年逐步量产",
+    "summary": "Smart Eye 获一家未具名北美车企的乘员监测系统软件项目，将在已有驾驶员监测项目上增加全舱乘员监测，覆盖46款车型。企业计划于2028年初先导入驾驶员监测，并从2029年起逐步导入乘员监测；7500万瑞典克朗收入估算基于生命周期渗透率预测，并非已实现收入。",
+    "category": "核心件",
+    "relatedCategories": [
+      "控制器",
+      "整椅"
+    ],
+    "aiRelation": "enabling",
+    "sourceName": "Smart Eye",
+    "url": "https://smarteye.se/investors/press-releases/press-detail/?slug=smart-eye-expands-interior-sensing-footprint-46-car-models-with-global-oem",
+    "publishedAt": "2026-12-08",
+    "evidenceNote": "Smart Eye 官方发行人公告标注 2026-12-08，明确其作为软件 Tier-1 为46款车型提供 OMS，并给出2028年DMS、2029年OMS的计划导入时间。原文证明的是全舱乘员感知软件定点及计划量产，未披露具体 AI 模型、座椅内传感硬件替代或座椅调节联动，因此归为智能座椅/乘员感知链的基础能力，而非直接座椅 AI 应用。"
+  },
+  {
     "title": "Lotus 为 Karma Gyesera 设计并制造轻量化座椅，采用钢与铸镁骨架",
     "summary": "Lotus Engineering 获选为 Karma Gyesera Grand Coupe 设计、工程开发和制造座椅。座椅在英国 Hethel 工厂生产并直供整车装配线，骨架采用轻量化钢与铸镁组合，表面使用 Bridge of Weir 皮革和 Alcantara。该项目体现低批量高端座椅的工程与制造能力，原文未披露 AI 应用。",
     "category": "整椅",
