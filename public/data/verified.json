@@ -380,5 +380,17 @@
     "url": "https://www.toyota-boshoku.com/jp/news/261117.php",
     "publishedAt": "2026-11-17",
     "evidenceNote": "丰田纺织日本官网原文标注2026-11-17，明确这是公司首次面向市售车型开发全桶式座椅，并说明GRMN Corolla采用计划、GFRP骨架及轻量化和薄型化目标。原文未披露AI或机器学习，因此归为相邻产业技术；上市时间为当时计划，不外推为已经批量交付。"
+  },
+  {
+    "title": "GRAMMER在座椅工厂扩展自主移动机器人，年运输量约50万次",
+    "summary": "GRAMMER在德国Haselmühl座椅制造基地扩展自主移动机器人（AMR）物流。企业披露，2023年投用的首个项目由4辆自主车辆在过去12个月搬运约20万托盘；另一项目自2025年8月从1辆车起步，计划到2026年底扩至21辆，目前在车队尚未满配时已实现每年约50万次自主运输。上述运量和扩容时间均为企业口径。",
+    "category": "整椅",
+    "relatedCategories": [],
+    "aiRelation": "adjacent",
+    "sourceName": "GRAMMER",
+    "url": "https://www.grammer.com/pressemitteilungen/artikel/grammer-entwickelt-standort-haselmuehl-mit-innovativer-logistik-und-automatisierung-weiter/",
+    "publishedAt": "2026-12-14",
+    "evidenceNote": "GRAMMER官方新闻稿标注2026-12-14，明确Haselmühl工厂已集成自主移动机器人，并给出4辆车搬运约20万托盘、另一项目当前约50万次年度运输及计划扩至21辆的企业数据；GRAMMER既有官方资料将Haselmühl定义为商用车座椅制造基地。原文未披露人工智能、机器学习或座椅产品算法，因此仅归为座椅制造物流自动化的相邻产业技术；扩容目标和运量均未作独立验证。"
   }
 ]
+
