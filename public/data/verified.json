@@ -417,5 +417,19 @@
     "url": "https://www.media.stellantis.com/em-en/peugeot/press/peugeot-e-t16-concept-pelinova-emotion-in-a-tangible-form",
     "publishedAt": "2026-12-11",
     "evidenceNote": "Peugeot在Stellantis Media的官方原文标注2026-12-11，明确E-T16概念车桶椅将技术编织物与PELINOVA结合，并说明材料由生产前皮革纤维和TENCEL莱赛尔纤维构成、以高压水射流缠结且不使用胶黏剂或树脂。原文还说明其卷材形态可优化裁剪并减少材料浪费。该稿未披露AI、机器学习、客户定点或量产进度，因此归为座椅面套材料的相邻产业技术；材料碳足迹及生物基属性均为公告中的认证/企业口径，不外推为整车减排成效。"
+  },
+  {
+    "title": "Faurecia获美国专利：分级电压控制降低座椅气动舒适系统阀噪声",
+    "summary": "Faurecia Autositze获得一项座椅气动舒适系统美国专利。方案在开启电磁阀时以多级电压斜坡逐步升压，并在升压步骤后安排幅度较小的降压，以减缓阀内活动部件的加速度和撞击噪声；专利把该方法用于座椅按摩或气动调节等舒适功能。授权文本未披露车型、量产状态或人工智能应用。",
+    "category": "控制器",
+    "relatedCategories": [
+      "执行器",
+      "核心件"
+    ],
+    "aiRelation": "enabling",
+    "sourceName": "美国专利商标局（Faurecia Autositze）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12831339",
+    "publishedAt": "2026-12-15",
+    "evidenceNote": "美国专利US 12,831,339 B2的授权日为2026-12-15，受让人为Faurecia Autositze GmbH。独立权利要求限定座椅气动舒适系统的电磁阀供电控制：开启阶段采用多级电压斜坡，每次升压后再以较小幅度降压，以降低活动部件速度和开阀噪声；系统权利要求还明确气动部件可为集成于座椅的流体执行器。申请文本早于本次授权公开，因此本次新增事件仅指美国授权。原文未披露AI、机器学习、量产车型或独立NVH测试结果，归为智能座椅气动舒适控制基础。"
   }
 ]
