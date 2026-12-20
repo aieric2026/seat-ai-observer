@@ -431,5 +431,33 @@
     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12831339",
     "publishedAt": "2026-12-15",
     "evidenceNote": "美国专利US 12,831,339 B2的授权日为2026-12-15，受让人为Faurecia Autositze GmbH。独立权利要求限定座椅气动舒适系统的电磁阀供电控制：开启阶段采用多级电压斜坡，每次升压后再以较小幅度降压，以降低活动部件速度和开阀噪声；系统权利要求还明确气动部件可为集成于座椅的流体执行器。申请文本早于本次授权公开，因此本次新增事件仅指美国授权。原文未披露AI、机器学习、量产车型或独立NVH测试结果，归为智能座椅气动舒适控制基础。"
+  },
+  {
+    "title": "丰田纺织公开桶式座椅壳体加强结构专利申请：横向支架分散坐垫载荷",
+    "summary": "丰田纺织的一项美国专利申请公开了一种桶式座椅结构：壳体形成坐垫骨架，两侧支架把壳体固定到车辆地板，底部加强支架横跨并连接两侧支架，使从上方施加到壳体的载荷分散至两侧。申请文本描述的是骨架与固定结构方案，未披露车型、量产状态、性能试验结果或人工智能应用。",
+    "category": "骨架",
+    "relatedCategories": [
+      "整椅"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（Toyota Boshoku）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260403155",
+    "publishedAt": "2026-12-17",
+    "evidenceNote": "美国专利申请US 2026/0403155 A1于2026-12-17公开，申请人为Toyota Boshoku Kabushiki Kaisha。摘要及权利要求说明桶式壳体、两侧支架和跨接两侧的底部加强支架，并将向下载荷经加强支架分散至侧支架。本次新增事件仅指美国申请公开；原文未披露AI、机器学习、客户定点、量产车型或独立测试结果，故归为座椅骨架的相邻产业技术。"
+  },
+  {
+    "title": "福特公开气动颈枕座椅专利申请：独立控制气囊可调舒适度并实现按摩",
+    "summary": "福特的一项美国专利申请公开了集成在靠背上端与头枕之间的气动颈枕。系统以靠背内压缩机、气管和阀模块控制一个或多个气囊充放气，可与靠背其他气囊共用气动系统；多气囊可独立控制，用于改变支撑舒适度或执行按摩。原文属于研发方案，未披露量产车型、控制算法、效果验证或人工智能应用。",
+    "category": "核心件",
+    "relatedCategories": [
+      "整椅",
+      "执行器",
+      "控制器"
+    ],
+    "aiRelation": "enabling",
+    "sourceName": "美国专利商标局（Ford Global Technologies）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260403157",
+    "publishedAt": "2026-12-17",
+    "evidenceNote": "美国专利申请US 2026/0403157 A1于2026-12-17公开，申请人为Ford Global Technologies, LLC。权利要求明确颈枕位于靠背与头枕之间，包含气囊、压缩机、气管及阀模块，并说明多个气囊可独立充放气以提供按摩或改变舒适设置。原文未披露AI或机器学习，故仅归为主动舒适与智能座椅的气动执行和控制基础；专利申请公开不等于已获授权或已量产。"
   }
 ]
