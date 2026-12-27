@@ -1,5 +1,152 @@
 [
   {
+    "title": "现代汽车集团介绍现代坦迪斯气动座椅：控制器按驾驶状态与时长调节气囊",
+    "summary": "现代汽车集团在零部件技术专题中介绍现代坦迪斯座椅能力：气动系统由控制器读取驾驶状态与行驶时长，并对座椅内气囊充气以支撑姿态、缓解疲劳；同文还提到滑轨、调角等座椅机构，以及Genesis GV90 Neolun可旋转180度的前排座椅。原文没有披露算法、传感器配置、量产覆盖范围或人工智能应用。",
+    "category": "整椅",
+    "relatedCategories": [
+      "控制器",
+      "执行器",
+      "核心件"
+    ],
+    "aiRelation": "enabling",
+    "sourceName": "Hyundai Motor Group",
+    "url": "https://www.hyundaimotorgroup.com/en/story/hyundai-motor-group-automotive-components-materials-technology",
+    "publishedAt": "2026-12-24",
+    "evidenceNote": "现代汽车集团官方Journal页面明确标注2026-12-24（KST），正文点名Hyundai Transys，并说明其气动座椅控制器读取驾驶条件和行驶时间、驱动气囊提供姿态支撑；同时列举座椅滑动、调角和GV90 Neolun旋转座椅。原文未出现AI或机器学习，也未给出独立疲劳改善验证，故仅归为智能座椅控制基础，不把集团专题表述成当日新量产发布。"
+  },
+  {
+    "title": "佛吉亚获美国座椅电动调节机构专利：套接型材与外置电机组成紧凑驱动系统",
+    "summary": "Faurecia Autositze获得一项车辆座椅电动调节机构美国专利。方案以相互套接的内外型材、丝杠和螺母形成调节装置，电机可布置在横向连接件上，并可并联驱动左右调节机构；专利还设置滑动衬套及碰撞时限制旋转的止挡结构。授权文本未披露车型、量产状态或人工智能应用。",
+    "category": "执行器",
+    "relatedCategories": [
+      "电机",
+      "骨架",
+      "核心件"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（Faurecia Autositze）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12836422",
+    "publishedAt": "2026-12-22",
+    "evidenceNote": "美国专利US 12,836,422 B2于2026-12-22授权，受让人为Faurecia Autositze GmbH；授权文本限定内外型材、丝杠螺母、横向布置的电动驱动及并行调节机构等结构。本次新增事件仅指美国授权，相关申请US 2025/0091484此前已公开；原文未披露AI、机器学习、客户定点或量产效果，归为座椅执行器相邻技术。"
+  },
+  {
+    "title": "Stellantis旗下FCA获低车顶车辆可调座椅专利：滑轨与连杆支持前后移动和躺姿切换",
+    "summary": "FCA US获得一项低车顶车辆可调座椅美国专利。座椅通过固定轨、滑轨、连杆臂和枢转臂，在前后移动之外，可让靠背与坐垫相对支撑机构共同转动，并允许坐垫相对靠背调整，用于在低车顶和低坐姿环境中适配不同驾驶者。原文未披露量产项目或人工智能应用。",
+    "category": "骨架",
+    "relatedCategories": [
+      "整椅",
+      "核心件"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（FCA US）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12836423",
+    "publishedAt": "2026-12-22",
+    "evidenceNote": "美国专利US 12,836,423 B2于2026-12-22授权，受让人为FCA US LLC。权利要求描述固定轨、滑动轨、连杆臂及枢转臂，使座椅可前后移动并在常规与躺姿间切换。本次事件仅指美国授权；申请US 2026/0200372此前已公开，原文未披露AI、机器学习、客户定点或独立舒适性验证。"
+  },
+  {
+    "title": "现代与起亚获单柱升降座椅专利：四连杆模块配合同步杆和调角电机",
+    "summary": "现代汽车、起亚与Daewon Precision获得一项单柱式车辆座椅升降结构美国专利。模块在上、下基座之间配置前后连接支架，并由调角器、同步杆和电机带动后侧支架旋转，从而调节座椅骨架高度；方案目标是简化单柱结构并抑制间隙与晃动。原文未披露车型、量产状态或人工智能应用。",
+    "category": "骨架",
+    "relatedCategories": [
+      "电机",
+      "执行器",
+      "整椅"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（Hyundai Motor、Kia、Daewon Precision）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12836424",
+    "publishedAt": "2026-12-22",
+    "evidenceNote": "美国专利US 12,836,424 B2于2026-12-22授权，受让人为Hyundai Motor Company、Kia Corporation和Daewon Precision Industrial。独立权利要求限定座椅骨架与可升降单柱模块，从属权利要求进一步限定同步杆、调角器和电机。本次事件仅指美国授权，申请US 2025/0381891此前已公开；原文未披露AI或量产车型。"
+  },
+  {
+    "title": "现代坦迪斯等获辅助起坐座椅专利：控制电机改变坐垫前后倾角",
+    "summary": "现代汽车、起亚与现代坦迪斯获得一项辅助乘员坐下和起身的车辆座椅美国专利。控制器驱动倾转电机，在坐姿状态使坐垫前部相对较高，在起身状态使后部相对较高，并配合座椅框架运动，面向老年人和行动不便乘员改善进出便利性。原文未披露量产车型、控制算法或人工智能应用。",
+    "category": "执行器",
+    "relatedCategories": [
+      "控制器",
+      "电机",
+      "整椅",
+      "骨架"
+    ],
+    "aiRelation": "enabling",
+    "sourceName": "美国专利商标局（Hyundai Motor、Kia、Hyundai Transys）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12836425",
+    "publishedAt": "2026-12-22",
+    "evidenceNote": "美国专利US 12,836,425 B2于2026-12-22授权，受让人为Hyundai Motor Company、Kia Corporation和Hyundai Transys Inc.。权利要求明确控制器按坐下/起身状态控制倾转电机，使坐垫前后端形成不同高度关系。本次事件仅指美国授权，申请US 2025/0187501此前已公开；原文未披露AI或机器学习，故仅归为无障碍座椅电控基础。"
+  },
+  {
+    "title": "福特获座垫下充气约束装置专利：碰撞时向地板方向展开控制乘员运动",
+    "summary": "Ford Global Technologies获得一项车辆座椅充气安全装置美国专利。装置布置在座垫腿部承托区域下方，正常状态与地板保持间隔；特定碰撞发生时向下充气至地板，以对抗座垫向下运动，并配合安全带控制乘员运动学。原文未披露量产车型、触发算法、实测数据或人工智能应用。",
+    "category": "核心件",
+    "relatedCategories": [
+      "整椅",
+      "控制器"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（Ford Global Technologies）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12836431",
+    "publishedAt": "2026-12-22",
+    "evidenceNote": "美国专利US 12,836,431 B2于2026-12-22授权，受让人为Ford Global Technologies, LLC。授权文本说明充气装置位于座垫腿部承托区下方，并在特定碰撞时向地板方向展开以控制乘员相对腰带的运动。本次事件仅指美国授权，申请US 2026/0208637此前已公开；原文未披露AI、量产状态或独立碰撞验证。"
+  },
+  {
+    "title": "Lear获座椅通风组件专利：通风袋贯穿泡沫与基板并固定到面套",
+    "summary": "Lear获得一项座椅通风组件美国专利。通风袋贴合坐垫泡沫外表面并与面套接触，袋体形成气腔和气道，连续穿过泡沫开孔及基板开孔后连接鼓风机，同时固定在面套上，使空气可在通风袋与面套之间流动。原文未披露车型、量产状态、性能数据或人工智能应用。",
+    "category": "核心件",
+    "relatedCategories": [
+      "发泡",
+      "面套",
+      "整椅"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（Lear Corporation）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12836432",
+    "publishedAt": "2026-12-22",
+    "evidenceNote": "美国专利US 12,836,432 B2于2026-12-22授权，受让人为Lear Corporation。权利要求限定泡沫开孔、通风袋气腔与气道、基板开孔、鼓风机连接及与面套的固定关系。本次新增事件仅指美国授权，申请US 2023/0406174此前已公开；原文未披露AI、机器学习、车型定点或通风性能数据。"
+  },
+  {
+    "title": "日本发条与斯巴鲁获座椅通风结构专利：风道穿过靠背支撑装置开口",
+    "summary": "日本发条与斯巴鲁获得一项车辆座椅通风结构美国专利。靠背泡沫后侧设置带贯通开口的姿态支撑装置，通风设备的风道部件穿过该开口并连接送吸风装置，从而在保留靠背支撑功能的同时组织座椅气流。原文未披露车型、量产状态、舒适性试验或人工智能应用。",
+    "category": "核心件",
+    "relatedCategories": [
+      "发泡",
+      "整椅"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（NHK Spring、Subaru）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12836433",
+    "publishedAt": "2026-12-22",
+    "evidenceNote": "美国专利US 12,836,433 B2于2026-12-22授权，受让人为NHK Spring Co., Ltd.和Subaru Corporation。权利要求明确靠背泡沫、带贯通开口的靠背支撑装置，以及穿入该开口的通风风道组件。本次事件仅指美国授权，申请US 2024/0075858此前已公开；原文未披露AI、量产车型或独立效果验证。"
+  },
+  {
+    "title": "宝马获面套一体化触控专利：触敏区域直接生成车辆功能控制信号",
+    "summary": "宝马获得一项座椅面套触控结构美国专利。电子控制元件的触敏表面与面套操作区域无缝衔接，乘员可通过轻触、滑动或多指动作生成车辆功能控制信号；方案还可加入导电面料、灯光或机械反馈。原文未披露具体车型、受控功能、量产状态或人工智能应用。",
+    "category": "开关",
+    "relatedCategories": [
+      "面套",
+      "控制器",
+      "整椅"
+    ],
+    "aiRelation": "enabling",
+    "sourceName": "美国专利商标局（BMW）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12836434",
+    "publishedAt": "2026-12-22",
+    "evidenceNote": "美国专利US 12,836,434 B2于2026-12-22授权，受让人为Bayerische Motoren Werke AG。独立权利要求限定座椅面套内的电子控制元件、触敏传感表面及无缝操作区域，并允许手势生成控制信号。本次事件仅指美国授权，申请US 2025/0042309此前已公开；原文未披露AI或机器学习，故归为座椅人机交互基础。"
+  },
+  {
+    "title": "Tokai Chemical获头枕面套密封结构专利：在发泡注入区控制撑杆开口",
+    "summary": "Tokai Chemical Industries获得一项头枕面套与发泡装配结构美国专利。多片面套在保留发泡树脂注入口的同时，通过内侧密封片、撑杆插孔、狭缝和舌片组织撑杆穿出区域，并可加入弹性件、加强片、魔术贴或双面胶固定，以在注入发泡材料时控制开口。原文未披露量产项目或人工智能应用。",
+    "category": "面套",
+    "relatedCategories": [
+      "发泡",
+      "核心件"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（Tokai Chemical Industries）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12836437",
+    "publishedAt": "2026-12-22",
+    "evidenceNote": "美国专利US 12,836,437 B2于2026-12-22授权，受让人为Tokai Chemical Industries, Ltd.。权利要求限定多片缝制面套、发泡树脂注入口、撑杆孔、狭缝、舌片和内侧密封片等结构。本次事件仅指美国授权，申请US 2025/0145069此前已公开；原文未披露AI、客户定点、量产或发泡泄漏测试结果。"
+  },
+  {
     "title": "宝马公开一体式中间件座椅固定结构美国申请",
     "summary": "宝马的一项美国专利申请公开座椅系统与车身承载件之间的固定结构。方案使用与座椅系统、车身承载件分别制造的中间件进行连接，中间件采用一体式铸件或一体式挤压型材。申请文本描述的是安装与车身连接结构，未披露车型、量产状态、性能试验或人工智能应用。",
     "category": "骨架",
