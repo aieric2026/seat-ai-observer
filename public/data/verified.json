@@ -1,5 +1,137 @@
 [
   {
+    "title": "丰田公开曲线导轨座椅摆动支撑结构美国申请",
+    "summary": "丰田的一项美国专利申请公开车辆座椅摆动支撑结构。方案以弧形曲线导轨、下表面沟槽和固定轴向位置的导向滚轮控制座面摆动，也可用滚珠、对置导轨和压紧件抑制浮动与间隙。原文描述的是机械支撑与定位方案，未披露驱动方式、车型、量产状态或人工智能应用。",
+    "category": "骨架",
+    "relatedCategories": [
+      "整椅",
+      "核心件"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（Toyota Motor）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260411163",
+    "publishedAt": "2026-12-24",
+    "evidenceNote": "美国专利申请US 2026/0411163 A1于2026-12-24公开，申请人为Toyota Jidosha Kabushiki Kaisha。权利要求明确摆动座面的曲线导轨、下表面沟槽、导向滚轮，以及可选滚珠、对置导轨和压紧件。原文未披露AI、机器学习、客户定点或量产验证，故归为座椅骨架相邻技术；申请公开不等于已获授权。"
+  },
+  {
+    "title": "雷诺公开火工释放式座椅骨架美国申请：紧急时解除固定并倾倒靠背",
+    "summary": "雷诺的一项美国专利申请公开紧急倾倒座椅靠背的骨架连接方案。靠背与坐垫骨架两侧通过固定系统连接，其中带火工装药的销在触发后破断或释放，让另一固定点作为铰链，使靠背可向后倾倒或在四点同时释放时拆离，以便事故救援。原文未披露触发控制、车型、验证结果或人工智能应用。",
+    "category": "核心件",
+    "relatedCategories": [
+      "骨架",
+      "整椅",
+      "控制器"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（Renault）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260411166",
+    "publishedAt": "2026-12-24",
+    "evidenceNote": "美国专利申请US 2026/0411166 A1于2026-12-24公开，申请人为Renault S.A.S.。权利要求限定靠背与坐垫骨架固定系统中的火工装药、可破断销及作为后续转轴的另一固定点。原文未披露AI、机器学习、触发算法、客户定点或碰撞/救援验证；本次事件仅指申请公开，不代表授权或量产。"
+  },
+  {
+    "title": "Lear公开多出口座椅气路阀总成美国申请",
+    "summary": "Lear的一项美国专利申请公开车辆座椅流体阀总成。歧管设置一个入口和多个出口，阀体可切换多个位置，每个位置只开放一个出口并关闭其余出口，以更紧凑地分配座椅气路；说明书还给出执行器和密封结构。原文未披露具体按摩或支撑功能、车型、量产状态或人工智能应用。",
+    "category": "核心件",
+    "relatedCategories": [
+      "执行器",
+      "控制器",
+      "整椅"
+    ],
+    "aiRelation": "enabling",
+    "sourceName": "美国专利商标局（Lear Corporation）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260411169",
+    "publishedAt": "2026-12-24",
+    "evidenceNote": "美国专利申请US 2026/0411169 A1于2026-12-24公开，申请人为Lear Corporation。摘要和说明书明确歧管入口、多个出口、可在多个位置间切换的阀及执行器结构，技术领域为车辆座椅流体系统。原文未披露AI或机器学习，故仅归为气动舒适系统的执行与控制基础；申请公开不等于授权或量产。"
+  },
+  {
+    "title": "丰田纺织公开肩部定向变形靠背骨架美国申请",
+    "summary": "丰田纺织的一项美国专利申请公开带能量吸收区的靠背骨架。左右侧框在对应乘员肩部的位置设置弯曲刚度低于上下相邻区域的EA部位，可通过弯曲、缩颈或截面差异使大载荷下优先塑性变形。原文未披露车型、量产状态、碰撞试验数据或人工智能应用。",
+    "category": "骨架",
+    "relatedCategories": [
+      "整椅",
+      "核心件"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（Toyota Boshoku）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260411171",
+    "publishedAt": "2026-12-24",
+    "evidenceNote": "美国专利申请US 2026/0411171 A1于2026-12-24公开，申请人为Toyota Boshoku Kabushiki Kaisha。独立权利要求限定左右侧框、上下框及位于乘员肩部的低弯曲刚度EA区域。原文未披露AI、机器学习、量产车型或独立碰撞验证，故归为骨架与被动安全的相邻产业技术。"
+  },
+  {
+    "title": "丰田纺织公开承压板与侧框一体加强靠背骨架美国申请",
+    "summary": "丰田纺织的另一项美国专利申请公开一体化靠背骨架。承压板形成支撑乘员背部的表面，加强筋与承压板一体成形并从上端延伸至下端，同时承担侧框作用，以减少分立部件并组织载荷路径。原文未披露材料、制造工艺、车型、量产状态或人工智能应用。",
+    "category": "骨架",
+    "relatedCategories": [
+      "整椅",
+      "核心件"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（Toyota Boshoku）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260411172",
+    "publishedAt": "2026-12-24",
+    "evidenceNote": "美国专利申请US 2026/0411172 A1于2026-12-24公开，申请人为Toyota Boshoku Kabushiki Kaisha。摘要明确承压板形成乘员背部支撑面，并以与承压板一体成形、上下延伸的加强筋构成侧框。本次事件与同批肩部EA区申请的结构目标和权利要求不同；原文未披露AI、量产或性能验证。"
+  },
+  {
+    "title": "捷豹路虎公开可变形座椅支撑基材美国申请：压力传感与执行器可分区调节",
+    "summary": "捷豹路虎的一项美国专利申请公开可适应乘员轮廓的座椅支撑基材。基材含带穿孔矩阵的可拉伸区域和受载弯曲区域，可布置在坐垫或靠背支撑结构与衬垫之间；从属方案加入执行器、压力或占位传感器和控制系统，按用户输入、实时反馈或存储配置分区改变支撑。原文未披露AI模型、车型或量产状态。",
+    "category": "核心件",
+    "relatedCategories": [
+      "执行器",
+      "控制器",
+      "发泡",
+      "整椅"
+    ],
+    "aiRelation": "enabling",
+    "sourceName": "美国专利商标局（Jaguar Land Rover）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260411173",
+    "publishedAt": "2026-12-24",
+    "evidenceNote": "美国专利申请US 2026/0411173 A1于2026-12-24公开，申请人为Jaguar Land Rover Limited。摘要限定穿孔可拉伸区与弹性弯曲区；从属描述进一步包含执行器、压力/占位传感器及基于用户输入、传感数据或存储配置的控制。原文未披露AI或机器学习，故归为自适应座椅的智能化基础；申请公开不等于授权或量产。"
+  },
+  {
+    "title": "美国申请公开热塑性纤维衬垫与支撑件防滑固定结构",
+    "summary": "一项美国专利申请公开车辆坐垫或靠背的支撑件与衬垫组合。衬垫由连续热塑性纤维三维缠结并热封成环，支撑面上的突出保持件插入纤维之间，限制衬垫相对支撑件滑移；面套可覆盖衬垫并固定在支撑件背面。原文未披露客户、车型、量产状态或人工智能应用。",
+    "category": "发泡",
+    "relatedCategories": [
+      "面套",
+      "整椅",
+      "核心件"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260411174",
+    "publishedAt": "2026-12-24",
+    "evidenceNote": "美国专利申请US 2026/0411174 A1于2026-12-24公开。摘要和权利要求明确连续热塑性纤维三维缠结衬垫、支撑件突出保持部及防滑固定关系，并说明可用于坐垫或靠背。原文未披露AI、机器学习、客户定点或量产验证，因此归为衬垫与装配的相邻产业技术；申请公开不等于授权。"
+  },
+  {
+    "title": "通用汽车公开可顺应受力的扶手舒适结构美国申请",
+    "summary": "通用汽车的一项美国专利申请公开扶手舒适结构。扶手基材通过狭缝划分可绕薄弱铰接区转动的接触区，覆盖层随按压力移动；弹簧、导向管和限位结构使接触区产生顺应位移并回到初始位置，面套可用沟槽和加强筋配合。原文未披露车型、量产状态或人工智能应用。",
+    "category": "核心件",
+    "relatedCategories": [
+      "面套",
+      "整椅"
+    ],
+    "aiRelation": "adjacent",
+    "sourceName": "美国专利商标局（GM Global Technology Operations）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260411175",
+    "publishedAt": "2026-12-24",
+    "evidenceNote": "美国专利申请US 2026/0411175 A1于2026-12-24公开，申请人为GM Global Technology Operations LLC。权利要求限定带狭缝和铰接区的扶手基材、随压力移动的接触区及覆盖层，并进一步限定弹簧、导向管和限位件。原文未披露AI、机器学习、量产车型或舒适性实测，归为扶手核心件相邻技术。"
+  },
+  {
+    "title": "现代与起亚公开压力感知气囊头枕美国申请",
+    "summary": "现代汽车与起亚的一项美国专利申请公开可按头部压力分布调节的气动头枕。头枕垫前侧布置气囊和对应压力传感器矩阵，控制器根据检测信号驱动进气或排气风机及阀组，对部分气囊充放气，从而改变头部支撑力和贴合轮廓。原文未披露人工智能模型、车型、量产状态或效果验证。",
+    "category": "核心件",
+    "relatedCategories": [
+      "控制器",
+      "执行器",
+      "整椅"
+    ],
+    "aiRelation": "enabling",
+    "sourceName": "美国专利商标局（Hyundai Motor、Kia）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260411176",
+    "publishedAt": "2026-12-24",
+    "evidenceNote": "美国专利申请US 2026/0411176 A1于2026-12-24公开，申请人为Hyundai Motor Company和Kia Corporation。独立权利要求明确头枕气囊与压力传感器矩阵、空气分配器、进排气风机及基于压力信号控制充放气的控制器。原文未披露AI或机器学习，故仅归为压力闭环头枕的智能化基础；申请公开不等于授权、定点或量产。"
+  },
+  {
     "title": "现代汽车集团介绍现代坦迪斯气动座椅：控制器按驾驶状态与时长调节气囊",
     "summary": "现代汽车集团在零部件技术专题中介绍现代坦迪斯座椅能力：气动系统由控制器读取驾驶状态与行驶时长，并对座椅内气囊充气以支撑姿态、缓解疲劳；同文还提到滑轨、调角等座椅机构，以及Genesis GV90 Neolun可旋转180度的前排座椅。原文没有披露算法、传感器配置、量产覆盖范围或人工智能应用。",
     "category": "整椅",
