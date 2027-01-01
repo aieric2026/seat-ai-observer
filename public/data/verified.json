@@ -897,5 +897,32 @@
     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260403157",
     "publishedAt": "2026-12-17",
     "evidenceNote": "美国专利申请US 2026/0403157 A1于2026-12-17公开，申请人为Ford Global Technologies, LLC。权利要求明确颈枕位于靠背与头枕之间，包含气囊、压缩机、气管及阀模块，并说明多个气囊可独立充放气以提供按摩或改变舒适设置。原文未披露AI或机器学习，故仅归为主动舒适与智能座椅的气动执行和控制基础；专利申请公开不等于已获授权或已量产。"
+  },
+  {
+    "title": "Grammer研发中心用物理信息机器学习加速座椅骨架合规筛查",
+    "summary": "Grammer Koltuk Sistemleri研发中心的一篇会议论文研究用物理信息代理模型替代部分座椅显式有限元滑台仿真，以减少法规合规筛查所需的计算量。论文以座椅结构、三点式安全带和乘员躯干的降阶模型生成训练与测试样本，比较多项代理模型；在其基准中，物理信息高斯过程模型以100次训练达到97.3±0.8%的通过/不通过判定一致率，永久座椅变形的R²为0.954。作者强调仍需在显式有限元座椅模型上验证。",
+    "category": "骨架",
+    "relatedCategories": [
+      "整椅",
+      "控制器"
+    ],
+    "aiRelation": "direct",
+    "sourceName": "Proceedings of Automotive Science and Technology（Grammer Koltuk Sistemleri R&D Center）",
+    "url": "https://dergipark.org.tr/en/pub/pastech/article/2073695",
+    "publishedAt": "2026-12-25",
+    "evidenceNote": "原文页面标注2026-12-25出版，作者Özcan Balkaya，支持机构为Grammer Koltuk Sistemleri San. ve Tic. A.Ş.研发中心。摘要明确使用机器学习代理模型、物理信息输入、高斯过程和座椅结构滑台合规筛查，并给出100次训练的97.3±0.8%判定一致率；结果来自透明基准模型，作者指出下一步才是在显式有限元座椅模型上验证。"
+  },
+  {
+    "title": "AI增强场景工程把功能化汽车内饰需求映射到产品线设计",
+    "summary": "德国不伦瑞克工业大学研究团队提出面向自动驾驶接驳车功能化内饰的 AI 增强场景驱动产品线工程方法。研究让大语言模型从多个专业视角提供成对判断，再用确定性一致性筛选、场景构建和工程回溯，把未来条件转化为产品族的共性与可变需求、组件和能力。论文明确研究者负责证据整理、场景选择和工程解释，LLM仅辅助结构化判断；成果针对乘客接触表面和模块化内饰，属于座椅相邻的内饰研发方法。",
+    "category": "面套",
+    "relatedCategories": [
+      "整椅"
+    ],
+    "aiRelation": "direct",
+    "sourceName": "Applied System Innovation（Technische Universität Braunschweig）",
+    "url": "https://www.mdpi.com/2571-5577/10/1/11",
+    "publishedAt": "2026-12-27",
+    "evidenceNote": "MDPI原文出版历史标注2026-12-27发表，作者来自Technische Universität Braunschweig。研究对象是自动驾驶接驳车的功能化、可循环乘客接触表面和模块化内饰，不是某一座椅量产产品；方法使用LLM辅助专业视角判断，并由研究者控制场景选择和工程解释，故归为面套/内饰相邻技术，AI相关性为研发方法而非座椅AI应用验证。"
   }
 ]
