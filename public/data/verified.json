@@ -924,5 +924,22 @@
     "url": "https://www.mdpi.com/2571-5577/10/1/11",
     "publishedAt": "2026-12-27",
     "evidenceNote": "MDPI原文出版历史标注2026-12-27发表，作者来自Technische Universität Braunschweig。研究对象是自动驾驶接驳车的功能化、可循环乘客接触表面和模块化内饰，不是某一座椅量产产品；方法使用LLM辅助专业视角判断，并由研究者控制场景选择和工程解释，故归为面套/内饰相邻技术，AI相关性为研发方法而非座椅AI应用验证。"
+  },
+  {
+    "title": "特斯拉公开一体化电气分配座椅申请：导电层嵌入骨架以减少外部线束",
+    "summary": "特斯拉的一项美国专利申请公开车辆座椅一体化电气分配结构。连续座椅骨架把坐垫与靠背连接，结构层之间嵌入导电层，为座椅上的传感器、执行器、加热件等提供电力或信号；申请还描述沿座椅底部至靠背布置导体、连接器和可插接端子，以减少后装线束并简化装配。原文是专利申请，未披露车型、量产状态或人工智能应用。",
+    "category": "线束",
+    "relatedCategories": [
+      "骨架",
+      "核心件",
+      "控制器",
+      "电机",
+      "执行器"
+    ],
+    "aiRelation": "enabling",
+    "sourceName": "美国专利商标局（Tesla）",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260420073",
+    "publishedAt": "2026-12-31",
+    "evidenceNote": "USPTO公开申请US 2026/0420073 A1《Vehicle Seat with Integrated Electrical Distribution》于2026-12-31公开，申请人为Tesla Inc.。摘要和说明书描述连续坐垫/靠背骨架、嵌入结构层的导电层，以及向传感器、执行器和加热件传输电力或信号的方案；申请目标包括减少外部线束、节省座椅装配空间和时间。原文未披露AI、机器学习、客户定点或量产验证，故归为线束与座椅电气架构的智能化基础；申请公开不等于授权或量产。"
   }
 ]
